@@ -93,6 +93,7 @@ By default, only executables (defined as .exe .bat .cmd .vbs...) are shown.
 | Ver | Date | Update | MD5 |
 | --- | --- | --- | --- |
 | TBC | 20200704 | Information update | Refer to [GitHub Releases](https://github.com/wandersick/enhanced-command-prompt-portable/releases) |
+| 1.2b | 20261216 | Removes files related to blat which caused the false-positive malware alert | ec210ee717a52dd1e9337a7aeae45c07 |
 | 1.2a | 20110105 | Fixes an issue where the last character in PATH is stripped | 5b234884461157d1b595dcfc6d6e2e22 |
 | 1.2 | 20100103 | Coding consolidation | 0a57d4f1efc1152ccbb3eabd61032317 |
 | 1.1 | 20090921 | Original release | 38d1bde4b9137fcf70d85f6033ec241c |
